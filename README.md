@@ -8,7 +8,7 @@ CS & Cybersecurity student in Paris, building projects around secure software an
 
 ## 🌐 Socials:
 
-[![X](https://img.shields.io/badge/X-black.svg?style=for-the-badge&logo=X&logoColor=white)](https://x.com/txu7t)
+
 [![Telegram](https://img.shields.io/badge/Telegram-@tx7ut-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/tx7ut)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-GYro-red?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/GYro)
 [![HackerOne](https://img.shields.io/badge/HackerOne-txu7t-black?style=for-the-badge&logo=hackerone&logoColor=white)](https://hackerone.com/txu7t)
